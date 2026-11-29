@@ -3966,9 +3966,17 @@
    "ergebnis": "https://bsky.app/profile/did:plc:oxf3wiaqdwhmokxkoi7i4caf/post/3n3h6masu5l2z",
    "zeit": "2026-11-29T13:07:49.845545+01:00"
   },
+  "bluesky_en": {
+   "ergebnis": "https://bsky.app/profile/did:plc:oxf3wiaqdwhmokxkoi7i4caf/post/3n3hbxipots2o",
+   "zeit": "2026-11-29T14:07:48.437923+01:00"
+  },
   "discord_de": {
    "ergebnis": "discord:1576570395467849849",
    "zeit": "2026-11-29T13:07:49.845545+01:00"
+  },
+  "discord_en": {
+   "ergebnis": "discord:1576585488876445989",
+   "zeit": "2026-11-29T14:07:48.437923+01:00"
   },
   "facebook": {
    "ergebnis": "facebook:2620352041798645 (Video)",
@@ -3981,6 +3989,14 @@
   "mastodon_de": {
    "ergebnis": "https://mastodon.world/@ODIN_RPG/117699646137026461",
    "zeit": "2026-11-29T13:07:49.845545+01:00"
+  },
+  "mastodon_en": {
+   "ergebnis": "https://mastodon.world/@ODIN_RPG/117699881961442243",
+   "zeit": "2026-11-29T14:07:48.437923+01:00"
+  },
+  "threads": {
+   "ergebnis": "threads:18097527524678880",
+   "zeit": "2026-11-29T14:07:48.437923+01:00"
   }
  },
  "verlosung-halbzeit": {
