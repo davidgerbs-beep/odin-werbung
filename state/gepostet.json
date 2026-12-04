@@ -5260,9 +5260,17 @@
    "ergebnis": "https://bsky.app/profile/did:plc:oxf3wiaqdwhmokxkoi7i4caf/post/3n3ubpdcfii2j",
    "zeit": "2026-12-04T18:07:50.844264+01:00"
   },
+  "bluesky_en": {
+   "ergebnis": "https://bsky.app/profile/did:plc:oxf3wiaqdwhmokxkoi7i4caf/post/3n3ulrnguoa2k",
+   "zeit": "2026-12-04T21:08:05.322365+01:00"
+  },
   "discord_de": {
    "ergebnis": "discord:1578457835728273619",
    "zeit": "2026-12-04T18:07:50.844264+01:00"
+  },
+  "discord_en": {
+   "ergebnis": "discord:1578503202175975445",
+   "zeit": "2026-12-04T21:08:05.322365+01:00"
   },
   "facebook": {
    "ergebnis": "facebook:1375689388959077_122132766807490766",
@@ -5272,9 +5280,21 @@
    "ergebnis": "instagram:17909068380352458 (Reel)",
    "zeit": "2026-12-04T18:07:50.844264+01:00"
   },
+  "instagram_story": {
+   "ergebnis": "story:18127672847029675 (Video)",
+   "zeit": "2026-12-04T21:08:05.322365+01:00"
+  },
   "mastodon_de": {
    "ergebnis": "https://mastodon.world/@ODIN_RPG/117729137400700831",
    "zeit": "2026-12-04T18:07:50.844264+01:00"
+  },
+  "mastodon_en": {
+   "ergebnis": "https://mastodon.world/@ODIN_RPG/117729846247349568",
+   "zeit": "2026-12-04T21:08:05.322365+01:00"
+  },
+  "threads": {
+   "ergebnis": "threads:18354255289266174",
+   "zeit": "2026-12-04T21:08:05.322365+01:00"
   }
  },
  "w11-tunguska": {
