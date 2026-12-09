@@ -5416,9 +5416,17 @@
    "ergebnis": "https://bsky.app/profile/did:plc:oxf3wiaqdwhmokxkoi7i4caf/post/3n4atzymnnb2i",
    "zeit": "2026-12-09T18:07:53.131522+01:00"
   },
+  "bluesky_en": {
+   "ergebnis": "https://bsky.app/profile/did:plc:oxf3wiaqdwhmokxkoi7i4caf/post/3n4b63pd4bj2x",
+   "zeit": "2026-12-09T21:07:47.043472+01:00"
+  },
   "discord_de": {
    "ergebnis": "discord:1580269781754323047",
    "zeit": "2026-12-09T18:07:53.131522+01:00"
+  },
+  "discord_en": {
+   "ergebnis": "discord:1580315061526995055",
+   "zeit": "2026-12-09T21:07:47.043472+01:00"
   },
   "facebook": {
    "ergebnis": "facebook:1375689388959077_122134399569490766",
@@ -5428,9 +5436,21 @@
    "ergebnis": "instagram:18109125428007677 (Reel)",
    "zeit": "2026-12-09T18:07:53.131522+01:00"
   },
+  "instagram_story": {
+   "ergebnis": "story:17919976722513114 (Video)",
+   "zeit": "2026-12-09T21:07:47.043472+01:00"
+  },
   "mastodon_de": {
    "ergebnis": "https://mastodon.world/@ODIN_RPG/117757449057765297",
    "zeit": "2026-12-09T18:07:53.131522+01:00"
+  },
+  "mastodon_en": {
+   "ergebnis": "https://mastodon.world/@ODIN_RPG/117758156531992184",
+   "zeit": "2026-12-09T21:07:47.043472+01:00"
+  },
+  "threads": {
+   "ergebnis": "threads:18480588913141622",
+   "zeit": "2026-12-09T21:07:47.043472+01:00"
   }
  },
  "weg-brettspiel": {
