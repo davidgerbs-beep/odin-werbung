@@ -5411,6 +5411,28 @@
    "zeit": "2026-09-27T17:07:27.898399+02:00"
   }
  },
+ "w12-reihe": {
+  "bluesky_de": {
+   "ergebnis": "https://bsky.app/profile/did:plc:oxf3wiaqdwhmokxkoi7i4caf/post/3n4atzymnnb2i",
+   "zeit": "2026-12-09T18:07:53.131522+01:00"
+  },
+  "discord_de": {
+   "ergebnis": "discord:1580269781754323047",
+   "zeit": "2026-12-09T18:07:53.131522+01:00"
+  },
+  "facebook": {
+   "ergebnis": "facebook:1375689388959077_122134399569490766",
+   "zeit": "2026-12-09T18:07:53.131522+01:00"
+  },
+  "instagram": {
+   "ergebnis": "instagram:18109125428007677 (Reel)",
+   "zeit": "2026-12-09T18:07:53.131522+01:00"
+  },
+  "mastodon_de": {
+   "ergebnis": "https://mastodon.world/@ODIN_RPG/117757449057765297",
+   "zeit": "2026-12-09T18:07:53.131522+01:00"
+  }
+ },
  "weg-brettspiel": {
   "bluesky_de": {
    "ergebnis": "https://bsky.app/profile/did:plc:oxf3wiaqdwhmokxkoi7i4caf/post/3mzlhjvokga22",
