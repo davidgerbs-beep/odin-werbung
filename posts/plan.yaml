@@ -3890,3 +3890,170 @@ posts:
     link: https://odin-rpg.de/en/tables
     tags:
     - OwlbearRodeo
+
+# ---------------- Winterakten Dezember 2026 (Werbe-Chat 01.12.; Registratur-Karten aus den PDFs, keine KI-Bilder) ----------------
+- id: winter-spieltisch
+  datum: "2026-12-06"
+  zeit: "18:00"
+  zeit_en: "19:30"
+  bild:
+    typ: zitat
+    de: "Die Runde wohnt verteilt?\n\nSpieltisch im Browser\nohne Konto\nohne Installation\nLink schicken, losspielen"
+    en: "Your group lives all over?\n\nA table in the browser\nno account\nno install\nsend the link, start playing"
+    quelle_de: "odin-rpg.de/tisch"
+    quelle_en: "odin-rpg.de/tisch"
+    alt_de: "Texttafel: Die Runde wohnt verteilt? Der O.D.I.N.-Spieltisch läuft im Browser, ohne Konto und ohne Installation. Link schicken, losspielen."
+    alt_en: "Text card: your group lives all over? The O.D.I.N. table runs in the browser, no account, no install. Send the link and start playing."
+  de:
+    text: |
+      Über die Feiertage sind alle da, nur nicht in derselben Stadt. Der O.D.I.N.-Spieltisch läuft im Browser: Würfel, Agentenbögen, Karten mit Nebel und Sicht, Handouts, Uhren.
+    mehr: |
+      Kein Konto, keine Installation, kein Abo. Die Spielleitung öffnet einen Raum und schickt den Link in die Gruppe. Die Abenteuer aus den Büchern liegen fertig bereit, mit Mauern und Türen.
+    link: https://odin-rpg.de/tisch/
+    tags: ["VTT", "PenAndPaper"]
+  en:
+    text: |
+      Over the holidays everyone is free, just not in the same city. The O.D.I.N. table runs in the browser: dice, agent sheets, maps with fog and line of sight, handouts, clocks.
+    mehr: |
+      No account, no install, no subscription. The GM opens a room and sends the link to the group. The adventures from the books are ready to go, walls and doors included.
+    link: https://odin-rpg.de/tisch/?lang=en
+    tags: ["VTT", "TTRPG"]
+
+- id: winter-hungernde
+  datum: "2026-12-10"
+  zeit: "18:00"
+  zeit_en: "19:30"
+  bild:
+    typ: akte
+    de: reg_a0521_de.jpg
+    en: reg_a0521_en.jpg
+    alt_de: "Karteikarte aus Band 22, Die Registratur: Der Hungernde des Nordens, REG-A-0521, mit Zitat und Registerfeldern."
+    alt_en: "Index card from Volume 22, The Registry: The Hungering One of the North, REG-A-0521, with a quote and registry fields."
+  de:
+    text: |
+      „Wir haben niemanden allein gelassen. Keine Minute. So verlangt es die Akte.“
+
+      Februar 2026, ein Lager 150 Kilometer hinter dem Ende der Straße in Ontario. Ein Sanitäter meldet per Satellitentelefon: Ein Mann ist in drei Wochen 13 Zentimeter gewachsen.
+    mehr: |
+      Vier Fälle seit 1927. Bis Februar war die Akte grau, ein Fall für Hungerwinter, „die es nicht mehr gibt“. Band 22 führt 105 Wesen auf Karteikarten, kostenlos und werbefrei.
+    link: https://odin-rpg.de/buch/die-registratur
+    tags: ["Winterakten"]
+  en:
+    text: |
+      “We didn't leave anyone alone. Not for a minute. That's what the file demands.”
+
+      February 2026, an exploration camp 150 km past the end of the road in Ontario. A paramedic calls on a satellite phone: a man has grown 13 cm in three weeks.
+    mehr: |
+      Four cases since 1927. Until February the file was grey, a case for starvation winters, “which no longer exist”. Volume 22 keeps 105 beings on index cards, free and ad-free.
+    link: https://odin-rpg.de/en/book/the-registry
+    tags: ["WinterFiles"]
+
+- id: winter-veilrift
+  datum: "2026-12-13"
+  zeit: "12:30"
+  zeit_en: "14:00"
+  bild:
+    typ: foto
+    datei: schleierriss_premium_de.jpg
+    datei_en: veilrift_premium_en.jpg
+    zeile_de: "Schleierriss · für den Tisch zwischen den Jahren"
+    zeile_en: "Veilrift · for the table between the holidays"
+    alt_de: "Bildschirmfoto aus Schleierriss im Browser: Lagekarte von Europa mit Rissen, die Agenten stehen als bemalte Miniaturen auf dem Plan."
+    alt_en: "Screenshot of Veilrift in the browser: a situation map of Europe with rifts, the agents stand on the board as painted miniatures."
+  de:
+    text: |
+      Für den Familientisch, an dem keiner Spielleiter sein will: Schleierriss ist das Brettspiel zu O.D.I.N. Alle spielen zusammen gegen die Risse, eine Partie dauert etwa 90 Minuten.
+    mehr: |
+      Für ein bis sechs Leute ab 12. Kostenlos im Browser oder zum Ausdrucken, Regelbuch liegt auf der Seite.
+    link: https://odin-rpg.de/schleierriss/
+    tags: ["Brettspiel"]
+  en:
+    text: |
+      For the family table where nobody wants to run the game: Veilrift is the O.D.I.N. board game. Everyone plays together against the rifts, and a game takes about 90 minutes.
+    mehr: |
+      One to six players, ages 12 and up. Free in the browser or as print and play, rulebook on the page.
+    link: https://odin-rpg.de/en/veilrift/
+    tags: ["BoardGame"]
+
+- id: winter-neuer-in-der-gemeinde
+  datum: "2026-12-21"
+  zeit: "18:00"
+  zeit_en: "19:30"
+  bild:
+    typ: akte
+    de: reg_s0235_de.jpg
+    en: reg_s0235_en.jpg
+    alt_de: "Karteikarte aus Band 22, Die Registratur: Der Neue in der Gemeinde, REG-S-0235, mit Zitat und Registerfeldern."
+    alt_en: "Index card from Volume 22, The Registry: The Newcomer in the Parish, REG-S-0235, with a quote and registry fields."
+  de:
+    text: |
+      „Ich habe ihn am 21. Dezember in den Wagen gesetzt. Er hat nur gefragt, wer am Dienstag den Kaffee kocht.“
+
+      Orust, Dezember 1958: In der Nacht nach der Festnahme des Dorflehrers verschwinden neun Einwohner. Seine Zelle ist am Morgen leer.
+    mehr: |
+      Zuletzt im März 2026 auf dem Klassenfoto einer Dorfschule auf den Färöern. Die Akte ist rot. Band 22 führt 105 Wesen auf Karteikarten, kostenlos und werbefrei.
+    link: https://odin-rpg.de/buch/die-registratur
+    tags: ["Winterakten"]
+  en:
+    text: |
+      “I put him in the car on 21 December. All he asked was who would make the coffee on Tuesday.”
+
+      Orust, December 1958: on the night after the village teacher's arrest, nine inhabitants go missing. His holding cell is empty in the morning.
+    mehr: |
+      Last seen in March 2026 on a village school class photo in the Faroe Islands. The file is red. Volume 22 keeps 105 beings on index cards, free and ad-free.
+    link: https://odin-rpg.de/en/book/the-registry
+    tags: ["WinterFiles"]
+
+- id: winter-schnellstart
+  datum: "2026-12-26"
+  zeit: "12:30"
+  zeit_en: "14:00"
+  bild:
+    typ: cover
+    de: cover_ODIN_13_Schnellstart.jpg
+    en: cover_ODIN_EN_13_Quickstart.jpg
+    alt_de: "Cover des O.D.I.N.-Schnellstarts."
+    alt_en: "Cover of the O.D.I.N. Quickstart."
+  de:
+    text: |
+      Zwischen den Jahren ist ein Abend frei, und am Tisch sitzen vier, die noch nie O.D.I.N. gespielt haben. Dafür gibt es den Schnellstart: Regeln, vier fertige Agenten und ein Einsatz für einen Abend.
+    mehr: |
+      Kostenlos als PDF, ohne Anmeldung. Wer online spielt, nimmt den Spieltisch im Browser dazu.
+    link: https://odin-rpg.de/buch/schnellstart
+    tags: ["PenAndPaper"]
+  en:
+    text: |
+      Between the holidays there is one free evening, and four people at the table who have never played O.D.I.N. That is what the Quickstart is for: rules, four ready agents and one mission for one evening.
+    mehr: |
+      Free PDF, no sign-up. Playing online? Add the browser table.
+    link: https://odin-rpg.de/en/book/quickstart
+    tags: ["TTRPG"]
+
+- id: winter-klopfer
+  datum: "2026-12-31"
+  zeit: "18:00"
+  zeit_en: "19:30"
+  bild:
+    typ: akte
+    de: reg_t0603_de.jpg
+    en: reg_t0603_en.jpg
+    alt_de: "Karteikarte aus Band 22, Die Registratur: Der Klopfer, REG-T-0603, mit Zitat und Registerfeldern."
+    alt_en: "Index card from Volume 22, The Registry: The Knocker, REG-T-0603, with a quote and registry fields."
+  de:
+    text: |
+      „Ich habe ihn gefragt, wie Sturm gegen Rapid ausgeht. Er hat dreimal geklopft. Es stand 1:1.“
+
+      Graz, seit 1963: Herr Kniely klopft aus Top 3, obwohl er tot ist. Heute Nacht klopft er schwach, bis gegen 2.40 Uhr.
+    mehr: |
+      Seit 1964 „durch Hausordnung erledigt“. Seit einem Handyvideo im Juni 2026 ist der Fall wieder offen. Band 22 führt 105 Wesen auf Karteikarten, kostenlos.
+    link: https://odin-rpg.de/buch/die-registratur
+    tags: ["Winterakten"]
+  en:
+    text: |
+      “I asked him how Sturm against Rapid would end. He knocked three times. It finished 1-1.”
+
+      Graz, since 1963: Mr Kniely knocks from Flat 3, although he is dead. Tonight the knocking is weak, until about 02:40.
+    mehr: |
+      “Settled by house rules” since 1964. Open again since a phone video in June 2026. Volume 22 keeps 105 beings on index cards, free.
+    link: https://odin-rpg.de/en/book/the-registry
+    tags: ["WinterFiles"]
