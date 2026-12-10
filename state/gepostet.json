@@ -5705,6 +5705,48 @@
    "zeit": "2026-11-02T20:07:48.235907+01:00"
   }
  },
+ "winter-spieltisch": {
+  "bluesky_de": {
+   "ergebnis": "übersprungen",
+   "zeit": "2026-12-10T13:07:55.302901+01:00"
+  },
+  "bluesky_en": {
+   "ergebnis": "übersprungen",
+   "zeit": "2026-12-10T13:07:55.302901+01:00"
+  },
+  "discord_de": {
+   "ergebnis": "übersprungen",
+   "zeit": "2026-12-10T13:07:55.302901+01:00"
+  },
+  "discord_en": {
+   "ergebnis": "übersprungen",
+   "zeit": "2026-12-10T13:07:55.302901+01:00"
+  },
+  "facebook": {
+   "ergebnis": "übersprungen",
+   "zeit": "2026-12-10T13:07:55.302901+01:00"
+  },
+  "instagram": {
+   "ergebnis": "übersprungen",
+   "zeit": "2026-12-10T13:07:55.302901+01:00"
+  },
+  "instagram_story": {
+   "ergebnis": "übersprungen",
+   "zeit": "2026-12-10T13:07:55.302901+01:00"
+  },
+  "mastodon_de": {
+   "ergebnis": "übersprungen",
+   "zeit": "2026-12-10T13:07:55.302901+01:00"
+  },
+  "mastodon_en": {
+   "ergebnis": "übersprungen",
+   "zeit": "2026-12-10T13:07:55.302901+01:00"
+  },
+  "threads": {
+   "ergebnis": "übersprungen",
+   "zeit": "2026-12-10T13:07:55.302901+01:00"
+  }
+ },
  "wuerfel-v2": {
   "bluesky_de": {
    "ergebnis": "https://bsky.app/profile/did:plc:oxf3wiaqdwhmokxkoi7i4caf/post/3mxrmsg66zz2o",
