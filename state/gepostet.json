@@ -5411,6 +5411,28 @@
    "zeit": "2026-09-27T17:07:27.898399+02:00"
   }
  },
+ "w12-handouts-tuer": {
+  "bluesky_de": {
+   "ergebnis": "https://bsky.app/profile/did:plc:oxf3wiaqdwhmokxkoi7i4caf/post/3n4fuydcelf2r",
+   "zeit": "2026-12-11T18:08:09.282959+01:00"
+  },
+  "discord_de": {
+   "ergebnis": "discord:1580994630986633308",
+   "zeit": "2026-12-11T18:08:09.282959+01:00"
+  },
+  "facebook": {
+   "ergebnis": "facebook:1375689388959077_122134806291490766",
+   "zeit": "2026-12-11T18:08:09.282959+01:00"
+  },
+  "instagram": {
+   "ergebnis": "instagram:18112679018195893 (Reel)",
+   "zeit": "2026-12-11T18:08:09.282959+01:00"
+  },
+  "mastodon_de": {
+   "ergebnis": "https://mastodon.world/@ODIN_RPG/117768774818885703",
+   "zeit": "2026-12-11T18:08:09.282959+01:00"
+  }
+ },
  "w12-reihe": {
   "bluesky_de": {
    "ergebnis": "https://bsky.app/profile/did:plc:oxf3wiaqdwhmokxkoi7i4caf/post/3n4atzymnnb2i",
