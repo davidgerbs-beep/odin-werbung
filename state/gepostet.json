@@ -5836,9 +5836,17 @@
    "ergebnis": "https://bsky.app/profile/did:plc:oxf3wiaqdwhmokxkoi7i4caf/post/3n4kf5cqvz32x",
    "zeit": "2026-12-13T13:07:54.911546+01:00"
   },
+  "bluesky_en": {
+   "ergebnis": "https://bsky.app/profile/did:plc:oxf3wiaqdwhmokxkoi7i4caf/post/3n4kih7cklp2x",
+   "zeit": "2026-12-13T14:07:08.185356+01:00"
+  },
   "discord_de": {
    "ergebnis": "discord:1581643852169875572",
    "zeit": "2026-12-13T13:07:54.911546+01:00"
+  },
+  "discord_en": {
+   "ergebnis": "discord:1581658756121632780",
+   "zeit": "2026-12-13T14:07:08.185356+01:00"
   },
   "facebook": {
    "ergebnis": "facebook:1510219234379385 (Video)",
@@ -5851,6 +5859,14 @@
   "mastodon_de": {
    "ergebnis": "https://mastodon.world/@ODIN_RPG/117778918897862583",
    "zeit": "2026-12-13T13:07:54.911546+01:00"
+  },
+  "mastodon_en": {
+   "ergebnis": "https://mastodon.world/@ODIN_RPG/117779151769596114",
+   "zeit": "2026-12-13T14:07:08.185356+01:00"
+  },
+  "threads": {
+   "ergebnis": "threads:17923388178537020",
+   "zeit": "2026-12-13T14:07:08.185356+01:00"
   }
  },
  "wuerfel-v2": {
