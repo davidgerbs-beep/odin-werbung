@@ -5831,6 +5831,28 @@
    "zeit": "2026-12-10T13:07:55.302901+01:00"
   }
  },
+ "winter-veilrift": {
+  "bluesky_de": {
+   "ergebnis": "https://bsky.app/profile/did:plc:oxf3wiaqdwhmokxkoi7i4caf/post/3n4kf5cqvz32x",
+   "zeit": "2026-12-13T13:07:54.911546+01:00"
+  },
+  "discord_de": {
+   "ergebnis": "discord:1581643852169875572",
+   "zeit": "2026-12-13T13:07:54.911546+01:00"
+  },
+  "facebook": {
+   "ergebnis": "facebook:1510219234379385 (Video)",
+   "zeit": "2026-12-13T13:07:54.911546+01:00"
+  },
+  "instagram": {
+   "ergebnis": "instagram:18087541460531204 (Reel)",
+   "zeit": "2026-12-13T13:07:54.911546+01:00"
+  },
+  "mastodon_de": {
+   "ergebnis": "https://mastodon.world/@ODIN_RPG/117778918897862583",
+   "zeit": "2026-12-13T13:07:54.911546+01:00"
+  }
+ },
  "wuerfel-v2": {
   "bluesky_de": {
    "ergebnis": "https://bsky.app/profile/did:plc:oxf3wiaqdwhmokxkoi7i4caf/post/3mxrmsg66zz2o",
