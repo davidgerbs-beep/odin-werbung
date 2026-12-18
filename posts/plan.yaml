@@ -3975,6 +3975,24 @@ posts:
     link: https://odin-rpg.de/en/veilrift/
     tags: ["BoardGame"]
 
+- id: podcast-charakterbogen
+  datum: "2026-12-18"
+  zeit: "18:00"
+  bild:
+    typ: zitat
+    de: "Von Vampire: Dark Ages in der 7. Klasse zum eigenen Rollenspiel."
+    quelle_de: "Hinter dem Charakterbogen · Folge 101"
+    alt_de: "Textkarte: Von Vampire: Dark Ages in der 7. Klasse zum eigenen Rollenspiel. Hinter dem Charakterbogen, Folge 101."
+  de:
+    text: |
+      In der 7. Klasse sah er eine Gruppe mit bunten Würfeln am Tisch sitzen. Mit einigen von ihnen spielt David Ger bis heute, und aus dieser Runde ist O.D.I.N. entstanden.
+    mehr: |
+      Darüber spricht er in Folge 101 von Hinter dem Charakterbogen. Danke an Fabian für das Gespräch.
+    link: https://letscast.fm/sites/hinter-dem-charakterbogen-geschichten-der-rollenspieler-c9544df8/episode/folge-101-hdc-mit-david-aka-dave
+    tags:
+      - Podcast
+      - PenAndPaper
+
 - id: winter-neuer-in-der-gemeinde
   datum: "2026-12-21"
   zeit: "18:00"
