@@ -2549,6 +2549,28 @@
    "zeit": "2026-10-05T21:07:55.114262+02:00"
   }
  },
+ "podcast-charakterbogen": {
+  "bluesky_de": {
+   "ergebnis": "https://bsky.app/profile/did:plc:oxf3wiaqdwhmokxkoi7i4caf/post/3n4xib3sm5b2n",
+   "zeit": "2026-12-18T18:08:20.279366+01:00"
+  },
+  "discord_de": {
+   "ergebnis": "discord:1583531390341877883",
+   "zeit": "2026-12-18T18:08:20.279366+01:00"
+  },
+  "facebook": {
+   "ergebnis": "facebook:1542302261284706 (Video)",
+   "zeit": "2026-12-18T18:08:20.279366+01:00"
+  },
+  "instagram": {
+   "ergebnis": "instagram:17943209973122125 (Reel)",
+   "zeit": "2026-12-18T18:08:20.279366+01:00"
+  },
+  "mastodon_de": {
+   "ergebnis": "https://mastodon.world/@ODIN_RPG/117808411680782333",
+   "zeit": "2026-12-18T18:08:20.279366+01:00"
+  }
+ },
  "podcast-wuerfelveteranen": {
   "bluesky_de": {
    "ergebnis": "https://bsky.app/profile/did:plc:oxf3wiaqdwhmokxkoi7i4caf/post/3mypide2xx32v",
